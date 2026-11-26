@@ -3,16 +3,15 @@
 
 ## 👨‍💻 Profile
 
- Hi, I'm **Kelvin Attatsi**, a Full-Stack Software Engineer and Computer Science graduate from the University of Ghana.
+Hi, I'm **Kelvin Attatsi**, a Full-Stack Software Engineer and Computer Science graduate from the University of Ghana.
 
-I'm passionate about designing, developing, and deploying software solutions. I work across web and mobile development, backend engineering, database systems, and cloud technologies.
+I'm passionate about designing, developing, and deploying software solutions across web and mobile platforms, backend systems, databases, and cloud infrastructure.
 
-I'm the Founder of **Milson Innovations**, where we build intelligent digital systems, SaaS products, mobile applications, and automation solutions for modern African businesses.
+I'm the CEO and Founder of **[Milson Innovations](https://milsoninnovations.com)**, where we build intelligent digital systems, SaaS products, mobile applications, and automation solutions.
 
-I'm continuously expanding my knowledge in software architecture, backend engineering, artificial intelligence, cybersecurity, and scalable system design.
+I'm continuously deepening my expertise in software architecture, backend engineering, artificial intelligence, cybersecurity, and scalable system design.
 
-I'm open to collaborating on meaningful software projects, open-source contributions, and innovative ideas that solve real-world problems.
-
+I'm open to collaborating on meaningful projects, contributing to open-source initiatives, and exploring innovative ideas that solve real-world problems.
 
 ## ♾️ Tech Stack
 
