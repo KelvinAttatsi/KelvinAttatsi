@@ -2,16 +2,16 @@
 
 
 ## 👨‍💻 Profile
-👋 Hi, I’m @KelvinMhacwilson
 
-👀 I’m interested in exploring various fields within computer science, including artificial intelligence, web development, machine learning, and cybersecurity.
+ Hi, I'm **Kelvin Attatsi**, a Full-Stack Software Engineer and Computer Science graduate from the University of Ghana.
 
-🌱 I’m currently learning advanced algorithms and data structures, machine learning, as well as honing my skills in full-stack web development.
+I'm passionate about designing, developing, and deploying software solutions. I work across web and mobile development, backend engineering, database systems, and cloud technologies.
 
-💞️ I’m looking to collaborate on open-source projects, particularly those related to web development.
+I'm the Founder of **Milson Innovations**, where we build intelligent digital systems, SaaS products, mobile applications, and automation solutions for modern African businesses.
 
-📫 How to reach me: You can reach out via email at kelvinmhacwilson@gmail.com.  Alternatively, you can also get in touch through my [Portfolio](https://kelvinmhacwilson.netlify.app/).
+I'm continuously expanding my knowledge in software architecture, backend engineering, artificial intelligence, cybersecurity, and scalable system design.
 
+I'm open to collaborating on meaningful software projects, open-source contributions, and innovative ideas that solve real-world problems.
 
 
 ## ♾️ Tech Stack
@@ -36,26 +36,41 @@
 ![React Native](https://img.shields.io/badge/-React-05122A?style=flat&logo=react)
 ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54)
 ![Next Js](https://img.shields.io/badge/next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
 
-
+  <!--
 ## ⚙️ GitHub Analytics
 
 <p align="center">
-<a href="https://github.com/KelvinAttatsi">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=KelvinAttatsi&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=KelvinAttatsi&layout=compact&langs_count=8&theme=algolia"/>
-</a>
+  <a href="https://github.com/KelvinMhacwilson">
+    <img height="180em" src="https://github-stats-extended.vercel.app/api?username=KelvinMhacwilson&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
+    <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=KelvinMhacwilson&layout=compact&langs_count=8&theme=algolia"/>
+  </a>
 </p>
+-->
 
 ## 🤙 Connect with Me
 
 <p align="center"><b>
-  <a href="https://www.instagram.com/kelvinmhacwilson/"><img src="https://img.shields.io/badge/kelvinmhacwilson--E4405F?style=flat&logo=Instagram&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/kelvin-mhacwilson-781521295/"><img src="https://img.shields.io/badge/-Kelvin%20Mhacwilson-0077B5?style=flat&logo=Linkedin&logoColor=white"/></a>
-<a href="mailto:kelvinmhacwilson@gmail.com"><img src="https://img.shields.io/badge/-kelvinmhacwilson@gmail-D14836?style=flat&logo=Gmail&logoColor=white"/></a>
-  <a href="https://kelvinmhacwilson.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-%23000000.svg?style=flat&logo=firefox&logoColor=white"/></a>
+<a href="https://www.instagram.com/kelvinmhacwilson/">
+  <img src="https://img.shields.io/badge/Instagram-kelvinmhacwilson-E4405F?style=flat&logo=instagram&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/kelvin-mhacwilson-781521295/">
+  <img src="https://img.shields.io/badge/LinkedIn-Kelvin%20Mhacwilson-0A66C2?style=flat&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:kelvinmhacwilson@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-kelvinmhacwilson-D14836?style=flat&logo=gmail&logoColor=white"/>
+</a>
+  <!-- <a href="https://kelvinmhacwilson.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-%23000000.svg?style=flat&logo=firefox&logoColor=white"/></a> -->
 <b></p>
 
-## 💪 Main Github Account
-Link: https://github.com/KelvinMhacwilson
+
 
